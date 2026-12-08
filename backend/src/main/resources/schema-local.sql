@@ -1,0 +1,41 @@
+CREATE TABLE IF NOT EXISTS login (
+    username VARCHAR(20) PRIMARY KEY,
+    password VARCHAR(20) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS passenger (
+    name VARCHAR(50) NOT NULL,
+    nationality VARCHAR(30) NOT NULL,
+    phone VARCHAR(20) NOT NULL,
+    address VARCHAR(100) NOT NULL,
+    aadhar VARCHAR(20) PRIMARY KEY,
+    gender VARCHAR(20) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS flight (
+    f_code VARCHAR(20) PRIMARY KEY,
+    f_name VARCHAR(50) NOT NULL,
+    source VARCHAR(50) NOT NULL,
+    destination VARCHAR(50) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS reservation (
+    PNR VARCHAR(30) PRIMARY KEY,
+    TICKET VARCHAR(30) NOT NULL,
+    aadhar VARCHAR(20) NOT NULL,
+    name VARCHAR(50) NOT NULL,
+    nationality VARCHAR(30) NOT NULL,
+    flightname VARCHAR(50) NOT NULL,
+    flightcode VARCHAR(20) NOT NULL,
+    src VARCHAR(50) NOT NULL,
+    dest VARCHAR(50) NOT NULL,
+    ddate VARCHAR(40) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS cancel (
+    pnr VARCHAR(30) PRIMARY KEY,
+    name VARCHAR(50) NOT NULL,
+    cancelno VARCHAR(30) NOT NULL,
+    fcode VARCHAR(20) NOT NULL,
+    ddate VARCHAR(40) NOT NULL
+);

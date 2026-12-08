@@ -1,0 +1,30 @@
+# Build outputs
+target/
+backend/target/
+frontend/dist/
+dist/
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Local embedded database & runtime logs
+backend/data/
+*.mv.db
+*.trace.db
+.logs/
+*.log
+npm-debug.log*
+
+# Environment & local overrides
+.env
+.env.local
+.env.*.local
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/*
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
