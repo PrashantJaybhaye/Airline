@@ -189,7 +189,7 @@ $backendProc = $null
 $frontendProc = $null
 
 try {
-    Write-Host "Starting Spring Boot backend on http://localhost:8080 ..." -ForegroundColor Yellow
+    Write-Host "Starting Spring Boot backend (API on port 8080)..." -ForegroundColor Yellow
     $backendProc = Start-Process -FilePath $mvnCmd `
         -ArgumentList $mvnArgs `
         -WorkingDirectory $BackendDir `
@@ -239,8 +239,8 @@ try {
 
     Write-Host ""
     Write-Host "Airline Management System is running!" -ForegroundColor Green
-    Write-Host "  Frontend : http://localhost:5173"
-    Write-Host "  Backend  : http://localhost:8080"
+    Write-Host "  Open App : http://localhost:5173  <-- Open this in your browser" -ForegroundColor Cyan
+    Write-Host "  API Base : http://localhost:8080/api"
     if ($effectiveMode -eq 'local') {
         Write-Host "  DB Mode  : Embedded local H2 (MySQL mode) - Login: admin / admin"
     } else {
